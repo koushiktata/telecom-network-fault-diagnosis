@@ -1,11 +1,4 @@
-# Telecom Network Anomaly Detection
 
-**Author:** Anurag Singh  
-**Model:** Weighted Ensemble — Transformer AE · MLP AE · Isolation Forest  
-**Hardware:** Apple M5 Pro · Metal Performance Shaders (MPS) GPU  
-**Dataset:** 129,600 rows · 37 KPIs · 13 anomaly types · 7 observability layers
-
----
 
 ## Overview
 
@@ -477,11 +470,3 @@ All 13 types are injected **into the test split only** — training and validati
 | `results/benchmark_comparison.csv` | Summary metrics: accuracy, F1, AUC, TP/FP/TN/FN |
 
 ---
-
-## License
-
-MIT
-
----
-
-*Built with PyTorch · scikit-learn · Trained on Apple M5 Pro MPS · Author: Anurag Singh*
